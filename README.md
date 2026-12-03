@@ -2,7 +2,7 @@
 
 A premium black-and-gold website for a fictional luxury car dealership in Dubai. Built as a portfolio project.
 
-**Live demo:** https://automobiletmk.netlify.app
+**Live demo:** https://cv-autos.netlify.app
 
 ## Pages
 - **Home** — hero, stats, featured vehicles, brands, testimonials
