@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse CV Auto's inventory of luxury and performance cars in Dubai, priced in AED with finance options.">
+    <title>Inventory - CV Auto Dubai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="CV Auto home">
+                <img src="logo-mark.svg" alt="" class="logo-mark" width="44" height="44">
+                <span class="logo-word"><span class="logo-name">CV <em>AUTO</em></span><span class="logo-tag">Luxury Motors &middot; Dubai</span></span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="inventory.html" class="nav-link active">Inventory</a></li>
+                    <li><a href="sell-car.html" class="nav-link">Sell a Car</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+97141234567" class="nav-call"><i class="fas fa-phone"></i> +971 4 123 4567</a>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO BANNER ===== -->
+    <section class="page-banner" style="background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80');">
+        <div class="container">
+            <h1>Our <span class="accent-text">Inventory</span></h1>
+            <p>Explore our exclusive collection of premium and luxury vehicles</p>
+        </div>
+    </section>
+
+    <!-- ===== FILTERS ===== -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>Brand</label>
+                    <select id="filterBrand">
+                        <option value="all">All Brands</option>
+                        <option value="mercedes">Mercedes-Benz</option>
+                        <option value="bmw">BMW</option>
+                        <option value="porsche">Porsche</option>
+                        <option value="rangerover">Range Rover</option>
+                        <option value="audi">Audi</option>
+                        <option value="lamborghini">Lamborghini</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Body Type</label>
+                    <select id="filterBody">
+                        <option value="all">All Types</option>
+                        <option value="suv">SUV</option>
+                        <option value="sedan">Sedan</option>
+                        <option value="coupe">Coupe</option>
+                        <option value="sports">Sports</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Price Range</label>
+                    <select id="filterPrice">
+                        <option value="all">All Prices</option>
+                        <option value="0-500000">Under AED 500K</option>
+                        <option value="500000-1000000">AED 500K &ndash; 1M</option>
+                        <option value="1000000-99999999">Above AED 1M</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" id="applyFilter"><i class="fas fa-filter"></i> Filter</button>
+                <button class="btn btn-outline" id="resetFilter"><i class="fas fa-redo"></i> Reset</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INVENTORY GRID ===== -->
+    <section class="section inventory-section">
+        <div class="container">
+            <div class="cars-grid" id="inventoryGrid">
+                <div class="car-card fade-in" data-brand="mercedes" data-body="suv" data-price="920000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&q=80" alt="Mercedes G63">
+                        <span class="car-badge">Featured</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Mercedes-Benz G63 AMG</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 12,500 km</span>
+                            <span><i class="fas fa-cog"></i> 4.0L V8</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 920,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="porsche" data-body="sports" data-price="780000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80" alt="Porsche 911">
+                        <span class="car-badge">Hot</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Porsche 911 Turbo S</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2022</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 18,000 km</span>
+                            <span><i class="fas fa-cog"></i> 3.8L Flat-6</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 780,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="rangerover" data-body="suv" data-price="1050000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&q=80" alt="Range Rover">
+                        <span class="car-badge">New</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Range Rover Autobiography</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2024</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 5,200 km</span>
+                            <span><i class="fas fa-cog"></i> 4.4L V8</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 1,050,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="bmw" data-body="sedan" data-price="540000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&q=80" alt="BMW M5">
+                        <span class="car-badge">Featured</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">BMW M5 Competition</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 9,800 km</span>
+                            <span><i class="fas fa-cog"></i> 4.4L V8</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 540,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="lamborghini" data-body="sports" data-price="1450000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=600&q=80" alt="Lamborghini">
+                        <span class="car-badge">Premium</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Lamborghini Huracan EVO</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 6,500 km</span>
+                            <span><i class="fas fa-cog"></i> 5.2L V10</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 1,450,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="audi" data-body="coupe" data-price="420000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=600&q=80" alt="Audi RS">
+                        <span class="car-badge">New</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Audi RS7 Sportback</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 14,200 km</span>
+                            <span><i class="fas fa-cog"></i> 4.0L V8</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 420,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="mercedes" data-body="sedan" data-price="380000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&q=80" alt="Mercedes S-Class">
+                        <span class="car-badge">Hot</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Mercedes-Benz S-Class</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2022</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 22,000 km</span>
+                            <span><i class="fas fa-cog"></i> 3.0L I6</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 380,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="bmw" data-body="suv" data-price="350000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600&q=80" alt="BMW X7">
+                        <span class="car-badge">Featured</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">BMW X7 xDrive40i</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 11,000 km</span>
+                            <span><i class="fas fa-cog"></i> 3.0L I6</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 350,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card fade-in" data-brand="porsche" data-body="suv" data-price="490000">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1614200179396-2bdb77ebf81b?w=600&q=80" alt="Porsche Cayenne">
+                        <span class="car-badge">New</span>
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Porsche Cayenne Turbo</h3>
+                        <div class="car-specs">
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-tachometer-alt"></i> 8,500 km</span>
+                            <span><i class="fas fa-cog"></i> 4.0L V8</span>
+                        </div>
+                        <div class="car-footer">
+                            <span class="car-price"><small>AED</small> 490,000</span>
+                            <button class="btn btn-small inquire-btn">Inquire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="no-results" id="noResults" style="display:none;">
+                <i class="fas fa-search"></i>
+                <h3>No vehicles match your filters</h3>
+                <p>Try adjusting your filter criteria</p>
+            </div>
+
+            <p class="finance-note">*Indicative monthly payment in AED: 20% down payment, 60 months at 3.49% p.a. Subject to bank approval.</p>
+
+            <div class="text-center mt-large">
+                <button class="btn btn-primary pulse" id="loadMoreBtn">Load More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Modal -->
+    <div class="modal" id="inquireModal">
+        <div class="modal-content modal-form">
+            <span class="modal-close" id="closeInquireModal">&times;</span>
+            <div id="inquireFormView">
+                <span class="section-tag">Vehicle Enquiry</span>
+                <h2 id="inquireCarName">Vehicle</h2>
+                <p class="inquire-price" id="inquireCarPrice"></p>
+                <form id="inquireForm" class="contact-form">
+                    <input type="hidden" name="vehicle" id="inquireVehicle">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Name *</label>
+                            <input type="text" name="name" required placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone *</label>
+                            <input type="tel" name="phone" required placeholder="+971 xx xxx xxxx">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" name="email" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>I'm interested in</label>
+                        <select name="interest">
+                            <option>Booking a test drive</option>
+                            <option>Finance quote (AED)</option>
+                            <option>Trade-in valuation</option>
+                            <option>General information</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+                </form>
+            </div>
+            <div id="inquireSuccessView" class="text-center" hidden>
+                <div class="modal-icon"><i class="fas fa-check-circle"></i></div>
+                <h2>Enquiry Received</h2>
+                <p>Thank you for your interest. A CV Auto specialist will contact you within 24 hours.</p>
+                <button type="button" class="btn btn-primary" id="inquireDoneBtn">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo footer-logo" aria-label="CV Auto home">
+                        <img src="logo-mark.svg" alt="" class="logo-mark" width="44" height="44">
+                        <span class="logo-word"><span class="logo-name">CV <em>AUTO</em></span><span class="logo-tag">Luxury Motors &middot; Dubai</span></span>
+                    </a>
+                    <p>Your trusted destination for premium and luxury vehicles in Dubai.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="inventory.html">Inventory</a></li>
+                        <li><a href="sell-car.html">Sell a Car</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="inventory.html">Car Sales</a></li>
+                        <li><a href="sell-car.html">Car Purchase</a></li>
+                        <li><a href="sell-car.html">Trade-In</a></li>
+                        <li><a href="contact.html">Financing</a></li>
+                        <li><a href="contact.html">Inspection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Sheikh Zayed Road, Dubai, UAE</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+97141234567">+971 4 123 4567</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@cvauto.ae">info@cvauto.ae</a></li>
+                        <li><i class="fas fa-clock"></i> Mon - Sat: 9AM - 9PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CV Auto. All rights reserved.</p>
+                <p>Designed by TMKGLOBALLLC</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/971501234567" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="script.js"></script>
+</body>
+</html>
