@@ -18,6 +18,18 @@ A premium black-and-gold website for a fictional luxury car dealership in Dubai.
 - Scroll animations, stat count-up and brands marquee (respects reduced-motion)
 - WhatsApp quick-contact button
 
+## Project structure
+```
+├── index.html        Home
+├── inventory.html    Inventory
+├── sell-car.html     Sell a Car
+├── about.html        About
+├── contact.html      Contact
+├── css/style.css     All styles
+├── js/script.js      All interactivity
+└── assets/           Logo and images
+```
+
 ## Tech
 Plain HTML, CSS and JavaScript. No build step: open `index.html` or deploy the folder as-is.
 
